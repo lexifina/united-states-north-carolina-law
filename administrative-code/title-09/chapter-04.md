@@ -1,0 +1,33 @@
+# CHAPTER 4 ‑ LOCAL GOVERNMENT ADVOCACY
+
+### SECTION .0100 ‑ LOCAL GOVERNMENT ADVOCACY COUNCIL
+
+#### 09 NCAC 04 .0101 CREATION AND PURPOSE
+
+#### 09 NCAC 04 .0102 COUNCIL COMPOSITION: MEETINGS
+
+#### 09 NCAC 04 .0103 ADDRESS OF COUNCIL
+
+History Note: Authority G.S. 143B‑4; 143B‑6; 143B‑10; 143B‑14; Executive Order 22;
+
+Eff. February 20, 1979;
+
+Transferred from 15A NCAC 19 Eff. July 1, 1983;
+
+Repealed Eff. March 1, 1989 in accordance with G.S. 150B‑59(c).
+
+### SECTION .0200 ‑ OFFICE OF LOCAL GOVERNMENT ADVOCACY
+
+#### 09 NCAC 04 .0201 CREATION AND PURPOSE
+
+#### 09 NCAC 04 .0202 STAFF
+
+#### 09 NCAC 04 .0203 ADDRESS OF THE OFFICE
+
+History Note: Authority G.S. 143B‑6; 143B‑10; 143B‑14; Executive Order 22;
+
+Eff. February 20, 1979;
+
+Transferred from 15A NCAC 19 Eff. July 1, 1983;
+
+Repealed Eff. March 1, 1989 in accordance with G.S. 150B‑59(c).
