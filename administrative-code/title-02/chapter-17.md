@@ -1,0 +1,37 @@
+# CHAPTER 17 ‑ STATE FARM OPERATIONS DIVISION
+
+## SUBCHAPTER 17A ‑ GENERAL
+
+#### 02 NCAC 17A .0101 OBJECTIVE
+
+#### 02 NCAC 17A .0102 SALE OF FARM PRODUCE
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 17, 1981.
+
+## SUBCHAPTER 17B ‑ COOPERATION
+
+#### 02 NCAC 17B .0101 LIVESTOCK RESEARCH
+
+#### 02 NCAC 17B .0102 MILK PROCESSING RESEARCH
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 17, 1981.
+
+## SUBCHAPTER 17C ‑ STATE FARMS
+
+#### 02 NCAC 17C .0101 TOTAL FARMS
+
+#### 02 NCAC 17C .0102 CROPS GROWN
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 17, 1981.
