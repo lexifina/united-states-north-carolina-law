@@ -1,0 +1,1133 @@
+# CHAPTER 7 ‑ PRIVATE PROTECTIVE SERVICES
+
+## SUBCHAPTER 7A ‑ PRIVATE PROTECTIVE SERVICES ESTABLISHED BY G.S. 74B
+
+### SECTION .0100 ‑ OFFICE RULES
+
+#### 12 NCAC 07A .0101 LOCATION
+
+#### 12 NCAC 07A .0102 PURPOSES
+
+#### 12 NCAC 07A .0103 DEFINITIONS
+
+#### 12 NCAC 07A .0104 ADMINISTRATIVE STAFF
+
+#### 12 NCAC 07A .0105 BOARD MEMBERS
+
+#### 12 NCAC 07A .0106 ELECTION OF CHAIRMAN AND VICE‑CHAIRMAN
+
+#### 12 NCAC 07A .0107 VACANCIES
+
+#### 12 NCAC 07A .0108 PRIVATE PROTECTIVE SERVICES BOARD
+
+History Note: Authority G.S. 74B‑1; 74B‑4(a); 74B‑4(c); 74B‑6(a); 74B‑7(1); 74B‑8; 150A‑10;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Repealed Eff. December 28, 1979.
+
+#### 12 NCAC 07A .0109 FEES
+
+History Note: Filed as an Emergency Amendment Eff. August 21, 1979 for a Period of 120 Days to Expire
+
+on December 19, 1979;
+
+Statutory Authority G.S. 74C‑9(e); 74C‑11(d);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. April 23, 1978;
+
+Emergency Amendment Expired Eff. December 19, 1979;
+
+Repealed Eff. December 28, 1979.
+
+#### 12 NCAC 07A .0110 BONDS
+
+History Note: Authority G.S. 74B‑12;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Repealed Eff. December 28, 1979.
+
+#### 12 NCAC 07A .0111 LICENSING AND REGISTRATION
+
+History Note: Authority G.S. 74B‑2; 74B‑3; 74B‑13;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 16, 1977;
+
+Repealed Eff. December 28, 1979.
+
+### SECTION .0200 ‑ LICENSING AND STANDARDS
+
+#### 12 NCAC 07A .0201 DUTIES OF THE BOARD
+
+#### 12 NCAC 07A .0202 MINIMUM STANDARDS FOR LICENSING
+
+#### 12 NCAC 07A .0203 EXPERIENCE REQUIREMENTS IN GENERAL
+
+#### 12 NCAC 07A .0204 SUBSTITUTE EXPERIENCE
+
+#### 12 NCAC 07A .0205 EXPERIENCE REQUIREMENTS FOR DETECTION OF DECEPTION
+
+#### 12 NCAC 07A .0206 APPROVED SCHOOLS
+
+#### 12 NCAC 07A .0207 DETERMINATION OF EXPERIENCE
+
+#### 12 NCAC 07A .0208 AGENCY LICENSE
+
+#### 12 NCAC 07A .0209 BRANCH OFFICES
+
+#### 12 NCAC 07A .0210 PRIVATE DETECTIVE TRAINEE PERMITS
+
+History Note: Authority G.S. 74B‑2; 74B‑7; 74B‑7(1); 74B‑7(1)(a); 74B‑7(e); 74B‑7(2); 74B‑7(5);
+
+74B‑10(c)(4); 74B‑10(c)(5); 74B‑15(e);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Repealed Eff. December 28, 1979.
+
+#### 12 NCAC 07A .0211 MACE TRAINING
+
+#### 12 NCAC 07A .0212 POLYGRAPH INTERN PERMIT
+
+#### 12 NCAC 07A .0213 NON‑RESIDENT POLYGRAPH EXAMINER
+
+History Note: Authority G.S. 74B‑2; 74B‑7; 74B‑11(b); 14‑401.6;
+
+Eff. April 23, 1978;
+
+Repealed Eff. December 28, 1979.
+
+### SECTION .0300 ‑ RULES CONCERNING LICENSEES
+
+#### 12 NCAC 07A .0301 EMPLOYER RESPONSIBILITIES
+
+#### 12 NCAC 07A .0302 IDENTIFICATION CARDS
+
+#### 12 NCAC 07A .0303 CONTRACTS
+
+#### 12 NCAC 07A .0304 REPORTS
+
+#### 12 NCAC 07A .0305 CONTINUATION OF BUSINESS
+
+#### 12 NCAC 07A .0306 UNIFORMS
+
+#### 12 NCAC 07A .0307 PROHIBITED ACTS
+
+#### 12 NCAC 07A .0308 INSTRUMENT REQUIREMENT DETECTION OF DECEPTION
+
+#### 12 NCAC 07A .0309 DETECTION OF DECEPTION EXAMINATION
+
+History Note: Authority G.S. 74B‑7(1),7(1)(a),(2); 74B‑10(c)(4)(5); 74B‑14; 74B‑15;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. October 1, 1978; April 23, 1978;
+
+Repealed Eff. December 28, 1979.
+
+SECTION .0400 ‑ PETITION FOR RULES
+
+Section .0400 of Subchapter 7A of Title 12 of the North Carolina Administrative Code (12 NCAC 7A .0400) has been recodified as 12 NCAC 7B .0800 of the North Carolina Administrative Code.
+
+SECTION .0500 ‑ NOTICE OF RULE MAKING HEARINGS
+
+Section .0500 of Subchapter 7A of Title 12 of the North Carolina Administrative Code (12 NCAC 7A .0500) has been recodified as 12 NCAC 7B .0900 of the North Carolina Administrative Code.
+
+SECTION .0600 ‑ RULE MAKING HEARINGS
+
+Section .0600 of Subchapter 7A of Title 12 of the North Carolina Administrative Code (12 NCAC 7A .0600) has been recodified as 12 NCAC 7B .1000 of the North Carolina Administrative Code.
+
+SECTION .0700 ‑ DECLARATORY RULINGS
+
+Section .0700 of Subchapter 7A of Title 12 of the North Carolina Administrative Code (12 NCAC 7A .0700) has been recodified as 12 NCAC 7B .1100 of the North Carolina Administrative Code.
+
+SECTION .0800 ‑ ADMINISTRATIVE HEARING PROCEDURES
+
+Section .0800 of Subchapter 7A of Title 12 of the North Carolina Administrative Code (12 NCAC 7A .0800) has been recodified as 12 NCAC 7B .1200 of the North Carolina Administrative Code.
+
+SECTION .0900 ‑ ADMINISTRATIVE HEARINGS: DECISIONS: RELATED RIGHTS AND
+
+PROCEDURES
+
+Section .0900 of Subchapter 7A of Title 12 of the North Carolina Administrative Code (12 NCAC 7A .0900) has been recodified as 12 NCAC 7B .1300 of the North Carolina Administrative Code.
+
+## SUBCHAPTER 7B ‑ PRIVATE PROTECTIVE SERVICES ESTABLISHED BY G.S. 74C
+
+### SECTION .0100 ‑ ADMINISTRATIVE RULES AND REGULATIONS
+
+#### 12 NCAC 07B .0101 BOARD ESTABLISHED
+
+#### 12 NCAC 07B .0102 LOCATION
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑4;
+
+Made Permanent With Change Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0103 PURPOSES
+
+#### 12 NCAC 07B .0104 BOARD MEMBERS
+
+#### 12 NCAC 07B .0105 VACANCIES
+
+#### 12 NCAC 07B .0106 REMOVAL FOR CAUSE
+
+#### 12 NCAC 07B .0107 ELECTION OF CHAIRMAN AND VICE‑CHAIRMAN
+
+#### 12 NCAC 07B .0108 STANDING COMMITTEES
+
+#### 12 NCAC 07B .0109 POWERS AND DUTIES OF THE BOARD
+
+#### 12 NCAC 07B .0110 ADMINISTRATIVE STAFF
+
+#### 12 NCAC 07B .0111 INVESTIGATIVE POWER
+
+#### 12 NCAC 07B .0112 DEFINITIONS
+
+History Note: Authority G.S. 74C‑4; 74C‑5; 74C‑6; 74C‑7; 74C‑13; 93B‑5; 138‑6;
+
+Eff. December 28, 1979;
+
+Amended Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0113 LICENSES AND PERMITS
+
+History Note: Filed as an Emergency Amendment [(a)] Eff. March 1, 1980, for a Period of 120 Days to
+
+Expire on June 29, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑7;
+
+Eff. December 28, 1979;
+
+Emergency Amendment Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0114 APPLICATION FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0115 MINIMUM STANDARDS FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0116 INVESTIGATION OF APPLICANT FOR A LICENSE OR PERMIT
+
+History Note: Authority G.S. 74C‑5; 74C‑6; 74C‑8;
+
+Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0117 FEES FOR LICENSES AND PERMITS
+
+History Note: Filed as an Emergency Amendment Eff. March 1, 1980 for a Period of 120 Days to Expire
+
+on June 29, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑9;
+
+Eff. December 28, 1979;
+
+Emergency Amendment Made Permanent with Change Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0118 RENEWAL OR RE‑ISSUE OF LICENSES AND PERMITS
+
+History Note: Filed as an Emergency Amendment [(e)(2)] Eff. March 21, 1980, for a Period of 120 Days
+
+to Expire on July 18, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑9;
+
+Eff. December 28, 1979;
+
+Amended Eff. June 27, 1980;
+
+Emergency Amendment [(e)(2)] Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0119 BOND
+
+#### 12 NCAC 07B .0120 LIABILITY INSURANCE
+
+History Note: Authority G.S. 74C‑5; 74C‑10;
+
+Eff. January 1, 1980;
+
+Amended Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0121 IDENTIFICATION CARDS OF LICENSEES
+
+#### 12 NCAC 07B .0122 REGISTRATION WITH THE BOARD
+
+#### 12 NCAC 07B .0123 APPLICATION FOR REGISTRATION
+
+#### 12 NCAC 07B .0124 MINIMUM STANDARDS FOR A REGISTRATION IDENTIFICATION CARD
+
+#### 12 NCAC 07B .0125 INVESTIGATION FOR REGISTRATION IDENTIFICATION CARD
+
+#### 12 NCAC 07B .0126 REGISTRATION IDENTIFICATION CARDS
+
+History Note: Authority G.S. 74C‑5; 74C‑6; 74C‑7; 74C‑11;
+
+Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0127 RENEWAL OR RE‑ISSUE OF REGISTRATION
+
+History Note: Filed as an Emergency Amendment [(c)(2)] Eff. March 21, 1980, for a Period of 120 Days
+
+to Expire on July 18, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑11;
+
+Eff. December 28, 1979;
+
+Emergency Amendment [(c)(2)] Made Permanent with Change Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0128 TEMPORARY EMPLOYEES
+
+History Note: Filed as an Emergency Amendment [(1)] Eff. March 1, 1980 for a Period of 120 Days to
+
+Expire on June 29, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑7;
+
+Eff. December 28, 1979;
+
+Emergency Amendment [(1)] Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0129 DISCIPLINARY ACTIONS
+
+History Note: Filed as an Emergency Amendment [(a)] Eff. March 1, 1980 for a Period of 120 Days to
+
+Expire on June 29, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑12; 74C‑17;
+
+Eff. December 28, 1979;
+
+Emergency Amendment [(a)] Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0130 SUMMARY SUSPENSIONS
+
+#### 12 NCAC 07B .0131 UNIFORMS AND EQUIPMENT
+
+#### 12 NCAC 07B .0132 PROHIBITED ACTS
+
+#### 12 NCAC 07B .0133 RECIPROCITY: TEMPORARY PERMIT
+
+#### 12 NCAC 07B .0134 DETERMINATION OF EXPERIENCE
+
+History Note: Authority G.S. 74C‑5; 74C‑12; 74C‑16; 74C‑18;
+
+Eff. December 28, 1979;
+
+Amended Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0200 ‑ RULES CONCERNING ARMORED CAR BUSINESS AND COURIER BUSINESS
+
+#### 12 NCAC 07B .0201 PURPOSE
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑5;
+
+Made Permanent Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0202 DEFINITIONS
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑3; 74C‑5;
+
+Made Permanent Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0203 LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0204 LICENSE AND PERMIT APPLICATIONS
+
+#### 12 NCAC 07B .0205 LICENSING QUALIFICATIONS
+
+#### 12 NCAC 07B .0206 EXPERIENCE REQUIREMENTS FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0207 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07B .0208 UNARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0209 EMPLOYMENT OF TEMPORARY UNARMED EMPLOYEES
+
+#### 12 NCAC 07B .0210 ARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0211 UNIFORMS AND EQUIPMENT
+
+#### 12 NCAC 07B .0212 DENIAL AND DISCIPLINARY ACTIONS
+
+History Note: Authority G.S. 74C‑5;
+
+Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0213 LAW ENFORCEMENT OFFICERS
+
+History Note: Authority G.S. 74C‑5;
+
+Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0300 ‑ RULES CONCERNING ALARM SYSTEM BUSINESS
+
+#### 12 NCAC 07B .0301 PURPOSE
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 20 Days to Expire
+
+on March 15, 1980;
+
+Statutory Authority G.S. 74C‑5;
+
+Made Permanent With Change Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0302 DEFINITIONS
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑3; 74C‑5;
+
+Made Permanent With Change Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0303 LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0304 LICENSE AND PERMIT APPLICATIONS
+
+#### 12 NCAC 07B .0305 LICENSING QUALIFICATIONS
+
+#### 12 NCAC 07B .0306 EXPERIENCE REQUIREMENTS FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0307 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07B .0308 APPROVED SCHOOLS
+
+#### 12 NCAC 07B .0309 UNARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0310 EMPLOYMENT OF TEMPORARY UNARMED EMPLOYEES
+
+#### 12 NCAC 07B .0311 ARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0312 UNIFORMS AND EQUIPMENT
+
+#### 12 NCAC 07B .0313 LICENSE AND PERMIT AUTHORIZATION
+
+#### 12 NCAC 07B .0314 ALARM RESPONDER BUSINESS PERMIT
+
+#### 12 NCAC 07B .0315 LICENSEE DUTIES
+
+#### 12 NCAC 07B .0316 DENIAL AND DISCIPLINARY ACTIONS
+
+History Note: Authority G.S. 74C‑5;
+
+Eff. December 28, 1979;
+
+Amended Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0317 LAW ENFORCEMENT OFFICERS
+
+History Note: Authority G.S. 74C‑5;
+
+Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0400 ‑ RULES CONCERNING DETECTION OF DECEPTION EXAMINERS AND BUSINESS
+
+#### 12 NCAC 07B .0401 PURPOSE
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑5.
+
+Made Permanent Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0402 DEFINITION
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑3; 74C‑5;
+
+Made Permanent Eff. December 28, 1979;
+
+Amended Eff. November 1, 1981;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0403 LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0404 LICENSE AND PERMIT APPLICATIONS
+
+#### 12 NCAC 07B .0405 LICENSING QUALIFICATIONS
+
+#### 12 NCAC 07B .0406 EXPERIENCE REQUIREMENTS: DETECTION OF DECEPTION EXAMINERS
+
+#### 12 NCAC 07B .0407 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07B .0408 APPROVED SCHOOLS
+
+#### 12 NCAC 07B .0409 DETECTION OF DECEPTION EXAMINATION
+
+#### 12 NCAC 07B .0410 ARMED LICENSEE REGISTRATION
+
+#### 12 NCAC 07B .0411 INSTRUMENT REQUIREMENT DETECTION OF DECEPTION
+
+#### 12 NCAC 07B .0412 LAW ENFORCEMENT OFFICERS
+
+#### 12 NCAC 07B .0413 DENIAL AND DISCIPLINARY ACTIONS
+
+History Note: Authority G.S. 74C‑5;
+
+Eff. December 28, 1979;
+
+Amended Eff. November 1, 1981; June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0500 ‑ RULES CONCERNING SECURITY GUARD AND PATROL BUSINESS: SECURITY PATROL BUSINESS AND GUARD DOG SERVICE BUSINESS
+
+#### 12 NCAC 07B .0501 PURPOSE
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑5;
+
+Made Permanent With Change Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0502 DEFINITIONS
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑3; 74C‑5;
+
+Made Permanent With Change Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0503 LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0504 LICENSE AND PERMIT APPLICATIONS
+
+#### 12 NCAC 07B .0505 LICENSING QUALIFICATIONS
+
+#### 12 NCAC 07B .0506 EXPERIENCE REQUIREMENTS FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0507 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07B .0508 UNARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0509 EMPLOYMENT OF TEMPORARY UNARMED EMPLOYEES
+
+#### 12 NCAC 07B .0510 ARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0511 EMPLOYMENT OF UNDERCOVER AGENTS
+
+#### 12 NCAC 07B .0512 LAW ENFORCEMENT OFFICERS
+
+#### 12 NCAC 07B .0513 UNIFORMS AND EQUIPMENT
+
+#### 12 NCAC 07B .0514 DENIALS AND DISCIPLINARY ACTIONS
+
+History Note: Authority G.S. 74C‑5; 74C‑16;
+
+Eff. December 28, 1979;
+
+Amended Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0600 ‑ RULES CONCERNING PRIVATE INVESTIGATION BUSINESS AND COUNTERINTELLIGENCE SERVICE BUSINESS
+
+#### 12 NCAC 07B .0601 PURPOSE
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑4;
+
+Made Permanent Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0602 DEFINITIONS
+
+History Note: Filed as an Emergency Regulation Eff. November 16, 1979, for a Period of 120 Days to
+
+Expire on March 15, 1980;
+
+Statutory Authority G.S. 74C‑3; 74C‑5;
+
+Made Permanent With Change Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0603 LICENSES AND PERMITS
+
+#### 12 NCAC 07B .0604 LICENSE AND PERMIT APPLICATIONS
+
+#### 12 NCAC 07B .0605 LICENSING QUALIFICATIONS
+
+#### 12 NCAC 07B .0606 EXPERIENCE REQUIREMENTS
+
+#### 12 NCAC 07B .0607 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07B .0608 UNARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0609 ARMED EMPLOYEE REGISTRATION
+
+#### 12 NCAC 07B .0610 CONTRACTS
+
+#### 12 NCAC 07B .0611 REPORTS
+
+History Note: Authority G.S. 74C‑5; 74C‑8; 74C‑9;
+
+Eff. December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0612 LAW ENFORCEMENT OFFICERS
+
+History Note: Authority G.S. 74C‑5;
+
+Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0700 ‑ RULES CONCERNING FIREARMS
+
+#### 12 NCAC 07B .0701 PURPOSE
+
+#### 12 NCAC 07B .0702 DEFINITIONS
+
+#### 12 NCAC 07B .0703 POWERS OF THE BOARD
+
+#### 12 NCAC 07B .0704 DUTIES OF THE ADMINISTRATOR
+
+History Note: Authority G.S. 74C‑5; 74C‑13;
+
+Eff. November 16, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0705 FIREARMS REGISTRATION PERMIT
+
+History Note: Filed as an Emergency Amendment [(i)] Eff. March 1, 1980 for a Period of 120 Days to
+
+Expire on June 29, 1980;
+
+Statutory Authority G.S. 74C‑5; 74C‑13;
+
+Eff. November 16, 1979;
+
+Emergency Amendment [(i)] Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0706 MINIMUM STANDARDS FOR A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07B .0707 APPLICATION FOR A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07B .0708 INVESTIGATION OF APPLICANTS
+
+#### 12 NCAC 07B .0709 TRAINING REQUIREMENTS FOR APPLICANTS
+
+#### 12 NCAC 07B .0710 CERTIFICATION OF TRAINING
+
+#### 12 NCAC 07B .0711 REQUIREMENTS FOR INSTRUCTORS
+
+#### 12 NCAC 07B .0712 CERTIFICATION OF FIREARMS TRAINERS
+
+History Note: Authority G.S. 74C‑5; 74C‑13; 74C‑14;
+
+Eff. November 16, 1979;
+
+Amended Eff. November 1, 1981; June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0713 RENEWAL OF A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07B .0714 EXPIRATION OF A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07B .0715 TRAINING REQUIREMENTS FOR RENEWAL OF PERMITS
+
+#### 12 NCAC 07B .0716 PROHIBITED ACTS
+
+#### 12 NCAC 07B .0717 DENIAL: SUSPENSION OR REVOCATION OF A PERMIT
+
+#### 12 NCAC 07B .0718 REGISTRATION OF PROPRIETARY SECURITY ORGANIZATION
+
+History Note: Authority G.S. 74C‑5; 74C‑13;
+
+Eff. January 1, 1980;
+
+Amended Eff. June 27, 1980;
+
+Repealed Eff. March 1, 1982.
+
+### SECTION .0800 ‑ PETITION FOR RULES
+
+#### 12 NCAC 07B .0801 RULE‑MAKING AND ADMINISTRATIVE HEARING PROCEDURES
+
+History Note: Authority G.S. 74C‑5; 74C‑12; 150A‑11; 150A‑14;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. November 1, 1981; December 28, 1979;
+
+Repealed Eff. March 1, 1982.
+
+#### 12 NCAC 07B .0802 CONTENTS OF PETITION
+
+#### 12 NCAC 07B .0803 DISPOSITION OF PETITIONS
+
+History Note: Authority G.S. 150A‑16; 74C‑5(1);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Repealed Eff. November 1, 1981.
+
+### SECTION .0900 ‑ NOTICE OF RULE MAKING HEARINGS
+
+#### 12 NCAC 07B .0901 TIMING OF NOTICE
+
+#### 12 NCAC 07B .0902 NOTICE MAILING LIST
+
+#### 12 NCAC 07B .0903 ADDITIONAL INFORMATION
+
+History Note: Authority G.S. 74B‑5; 74C‑5(1); 150A‑12;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Repealed Eff. November 1, 1981.
+
+### SECTION .1000 ‑ RULE MAKING HEARINGS
+
+#### 12 NCAC 07B .1001 REQUEST TO PARTICIPATE
+
+#### 12 NCAC 07B .1002 CONTENTS OF REQUEST: GENERAL TIME LIMITATIONS
+
+#### 12 NCAC 07B .1003 RECEIPT OF REQUEST: SPECIFIC TIME LIMITS
+
+#### 12 NCAC 07B .1004 WRITTEN SUBMISSIONS
+
+#### 12 NCAC 07B .1005 PRESIDING OFFICER: POWERS AND DUTIES
+
+#### 12 NCAC 07B .1006 STATEMENT OF REASONS FOR DECISION
+
+#### 12 NCAC 07B .1007 RECORD OF PROCEEDINGS
+
+History Note: Authority G.S.74C‑5(1); 150A‑12(a); 150A‑12(d); 150A‑12(e);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Repealed Eff. November 1, 1981.
+
+### SECTION .1100 ‑ DECLARATORY RULINGS
+
+#### 12 NCAC 07B .1101 SUBJECTS OF DECLARATORY RULINGS
+
+#### 12 NCAC 07B .1102 SUBMISSION OF REQUEST FOR RULING
+
+#### 12 NCAC 07B .1103 DISPOSITION OF REQUESTS
+
+#### 12 NCAC 07B .1104 RECORD OF DECISION
+
+#### 12 NCAC 07B .1105 DEFINITION
+
+History Note: Authority G.S. 74C‑5(1); 150A‑12(e); 150A‑17;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Repealed Eff. November 1, 1981.
+
+### SECTION .1200 ‑ ADMINISTRATIVE HEARING PROCEDURES
+
+#### 12 NCAC 07B .1201 RIGHT TO HEARING
+
+#### 12 NCAC 07B .1202 REQUEST FOR HEARING
+
+#### 12 NCAC 07B .1203 GRANTING OR DENYING HEARING REQUESTS
+
+History Note: Authority G.S. 74C‑12(b); 150A‑2(2); 150A‑23(a);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1204 NOTICE OF HEARING
+
+History Note: Filed as an Emergency Amendment [(2) and (6)] Eff. March 21, 1980, for a Period of 101
+
+Days to Expire on June 29, 1980;
+
+Filed as an Emergency Amendment [(2)] Eff. March 1, 1980 for a Period of 120 Days to
+
+Expire on June 29, 1980;
+
+Statutory Authority G.S. 150A‑23; 74C‑12(b);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Emergency Amendment [(2) and (6)] Eff. March 21, 1980 Made Permanent
+
+Eff. June 27, 1980;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1205 WHO SHALL HEAR CONTESTED CASES
+
+#### 12 NCAC 07B .1206 PETITION FOR INTERVENTION
+
+History Note: Authority G.S. 1A‑1, Rule 24; 74C‑12(b); 150A‑23(a); 150A‑32;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1207 TYPES OF INTERVENTION
+
+History Note: Filed as an Emergency Amendment [(a)] Eff. March 1, 1980 for a Period of 120 Days to
+
+Expire on June 29, 1980;
+
+Statutory Authority G.S. 1A‑1, Rule 24; 150A‑23(a); 74C‑12(b);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Emergency Amendment [(a)] Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1208 DISQUALIFICATION OF HEARING OFFICERS
+
+History Note: Authority G.S. 150A‑32; 74C‑12(b);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1209 WRITTEN ANSWERS TO HEARING NOTICE
+
+History Note: Filed as an Emergency Regulation Eff. March 21, 1980, for a Period of 120 Days to Expire
+
+on July 18, 1980;
+
+Statutory Authority G.S. 74C‑5; 150A‑25;
+
+Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. November 1, 1981.
+
+### SECTION .1300 ‑ ADMINISTRATIVE HEARINGS: DECISIONS: RELATED RIGHTS AND PROCEDURES
+
+#### 12 NCAC 07B .1301 FAILURE TO APPEAR
+
+#### 12 NCAC 07B .1302 SIMPLIFICATION OF ISSUES
+
+History Note: Authority G.S.74C‑12(b); 150A‑25(a); 150A‑33(5);
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1303 SUBPOENAS
+
+History Note: Filed as an Emergency Amendment [(d)] Eff. March 1, 1980 for a Period of
+
+120 Days to Expire on June 29, 1980;
+
+Statutory Authority G.S. 43‑3; 74C‑5; 150A‑27;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Emergency Amendment [(d)] Made Permanent Eff. June 27, 1980;
+
+Repealed Eff. November 1, 1981.
+
+#### 12 NCAC 07B .1304 FINAL DECISIONS IN ADMINISTRATIVE HEARINGS
+
+#### 12 NCAC 07B .1305 PROPOSALS FOR DECISION
+
+History Note: Authority G.S. 43‑3; 74C‑5; 150A‑34(a); 150A‑43;
+
+Eff. February 1, 1976;
+
+Readopted Eff. November 28, 1977;
+
+Amended Eff. December 28, 1979;
+
+Repealed Eff. November 1, 1981.
+
+## SUBCHAPTER 7C ‑ PRIVATE PROTECTIVE SERVICES BOARD
+
+### SECTION .0100 ‑ ORGANIZATION AND GENERAL PROVISIONS
+
+#### 12 NCAC 07C .0101 PURPOSE
+
+#### 12 NCAC 07C .0102 LOCATION
+
+#### 12 NCAC 07C .0103 STANDING COMMITTEES OF THE BOARD
+
+#### 12 NCAC 07C .0104 DEFINITIONS
+
+#### 12 NCAC 07C .0105 LICENSES AND PERMITS
+
+#### 12 NCAC 07C .0106 APPLICATION FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07C .0107 FEES FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07C .0108 RENEWAL OR RE‑ISSUE OF LICENSES AND PERMITS
+
+#### 12 NCAC 07C .0109 IDENTIFICATION CARDS OF LICENSEES
+
+#### 12 NCAC 07C .0110 REGISTRATION WITH THE BOARD
+
+#### 12 NCAC 07C .0111 APPLICATION FOR REGISTRATION
+
+#### 12 NCAC 07C .0112 MINIMUM STANDARDS FOR A REGISTRATION IDENTIFICATION CARD
+
+#### 12 NCAC 07C .0113 INVESTIGATION FOR REGISTRATION IDENTIFICATIONS CARD
+
+#### 12 NCAC 07C .0114 REGISTRATION IDENTIFICATION CARDS
+
+#### 12 NCAC 07C .0115 RENEWAL OR RE‑REISSUE OF REGISTRATION
+
+#### 12 NCAC 07C .0116 TEMPORARY EMPLOYEES
+
+#### 12 NCAC 07C .0117 UNIFORMS AND EQUIPMENT
+
+#### 12 NCAC 07C .0118 PROHIBITED ACTS
+
+#### 12 NCAC 07C .0119 WRITTEN REPRIMAND
+
+#### 12 NCAC 07C .0120 DETERMINATION OF EXPERIENCE
+
+#### 12 NCAC 07C .0121 LAW ENFORCEMENT OFFICERS SPECIAL PROVISIONS
+
+#### 12 NCAC 07C .0122 CONTRACTS
+
+#### 12 NCAC 07C .0123 RULE‑MAKING AND ADMINISTRATIVE HEARING PROCEDURES
+
+History Note: Filed as a Temporary Amendment Eff. June 28, 1982 for a Period of 120 Days to Expire on
+
+October 26, 1982;
+
+Statutory Authority G.S. 74C‑3 through 74C‑13; 74C‑15; 74C‑16;
+
+Eff. March 1, 1982;
+
+Amended Eff. March 1, 1982; September 1, 1982;
+
+Repealed Eff. June 1, 1984.
+
+### SECTION .0200 ‑ ALARM SYSTEM BUSINESS
+
+#### 12 NCAC 07C .0201 PURPOSE
+
+#### 12 NCAC 07C .0202 EXPERIENCE REQUIREMENTS FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07C .0203 TRAINEE REQUIREMENTS
+
+History Note: Authority G.S. 74C‑3; 74C‑5; 74C‑9;
+
+Eff. March 1, 1982;
+
+Repealed Eff. June 1, 1984.
+
+### SECTION .0300 ‑ DETECTION OF DECEPTION EXAMINERS AND BUSINESS
+
+#### 12 NCAC 07C .0301 PURPOSE
+
+#### 12 NCAC 07C .0302 EXPERIENCE REQUIREMENTS: DETECTION OF DECEPTION EXAMINERS
+
+#### 12 NCAC 07C .0303 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07C .0304 DETECTION OF DECEPTION EXAMINATION
+
+#### 12 NCAC 07C .0305 INSTRUMENT REQUIREMENT DETECTION OF DECEPTION
+
+History Note: Authority G.S. 74C‑3; 74C‑5; 74C‑9;
+
+Eff. March 1, 1982;
+
+Repealed Eff. June 1, 1984.
+
+### SECTION .0400 ‑ SECURITY GUARD AND PATROL BUSINESS: SECURITY PATROL BUSINESS AND GUARD DOG SERVICE BUSINESS
+
+#### 12 NCAC 07C .0401 PURPOSE
+
+#### 12 NCAC 07C .0402 EXPERIENCE REQUIREMENTS FOR LICENSES AND PERMITS
+
+#### 12 NCAC 07C .0403 TRAINEE REQUIREMENTS
+
+History Note: Authority G.S. 74C‑3; 74C‑5; 74C‑9;
+
+Eff. March 1, 1982;
+
+Repealed Eff. June 1, 1984.
+
+### SECTION .0500 ‑ PRIVATE INVESTIGATION BUSINESS AND COUNTERINTELLIGENCE SERVICE BUSINESS
+
+#### 12 NCAC 07C .0501 PURPOSE
+
+#### 12 NCAC 07C .0502 EXPERIENCE REQUIREMENTS
+
+#### 12 NCAC 07C .0503 TRAINEE REQUIREMENTS
+
+#### 12 NCAC 07C .0504 REPORTS
+
+History Note: Authority G.S. 74C‑4; 74C‑5; 74C‑9; 74C‑12;
+
+Eff. March 1, 1982;
+
+Repealed Eff. June 1, 1984.
+
+### SECTION .0600 ‑ RULES CONCERNING FIREARMS
+
+#### 12 NCAC 07C .0601 PURPOSE
+
+#### 12 NCAC 07C .0602 FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07C .0603 MINIMUM STANDARDS FOR A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07C .0604 APPLICATION FOR A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07C .0605 INVESTIGATION OF APPLICANTS
+
+#### 12 NCAC 07C .0606 TRAINING REQUIREMENTS FOR APPLICANTS
+
+#### 12 NCAC 07C .0607 CERTIFICATION OF TRAINING
+
+#### 12 NCAC 07C .0608 REQUIREMENTS FOR TRAINERS
+
+#### 12 NCAC 07C .0609 CERTIFICATION OF TRAINERS
+
+#### 12 NCAC 07C .0610 RENEWAL OF A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07C .0611 EXPIRATION OF A FIREARMS REGISTRATION PERMIT
+
+#### 12 NCAC 07C .0612 TRAINING REQUIREMENTS FOR RENEWAL OF PERMITS
+
+#### 12 NCAC 07C .0613 PROHIBITED ACTS
+
+#### 12 NCAC 07C .0614 DENIAL: SUSPENSION OR REVOCATION OF A PERMIT
+
+#### 12 NCAC 07C .0615 REGISTRATION OF A PROPRIETARY SECURITY ORGANIZATION
+
+History Note: Authority G.S. 74C‑5; 74C‑7; 74C‑13; 74C‑15;
+
+Eff. March 1, 1982;
+
+Repealed Eff. June 1, 1984.
+
+## SUBCHAPTER 07D ‑ PRIVATE PROTECTIVE SERVICES BOARD
+
+Codifier's Note: The rules codified in 12 NCAC 07D have been transferred and recodified to 14B NCAC 16 pursuant to S.L. 2014-100, s. 17.5(a)-(g), effective July 1, 2015.
