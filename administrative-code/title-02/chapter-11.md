@@ -1,0 +1,231 @@
+# CHAPTER 11 ‑ SEED AND FERTILIZER DIVISION
+
+## SUBCHAPTER 11A ‑ ORGANIZATIONAL RULES
+
+#### 02 NCAC 11A .0101 MAJOR DIVISION
+
+#### 02 NCAC 11A .0102 SECTIONS
+
+#### 02 NCAC 11A .0103 THE SEED SECTION
+
+#### 02 NCAC 11A .0104 THE FERTILIZER SECTION
+
+History Note: Authority G.S. 106‑2; 106‑277; 160‑50.1 et seq.
+
+Eff. February 1, 1976;
+
+Repealed Eff. January 1, 1985.
+
+## SUBCHAPTER 11B ‑ FERTILIZERS
+
+### SECTION .0100 ‑ MINIMUM SCREENING STANDARDS
+
+#### 02 NCAC 11B .0101 MINIMUM SCREENING STANDARDS
+
+History Note: Authority G.S. 106‑91;
+
+Eff. February 1, 1976;
+
+Amended Eff. July 25, 1977;
+
+Repealed Eff. July 1, 1980.
+
+#### 02 NCAC 11B .0102 CHLORINE GUARANTEE
+
+#### 02 NCAC 11B .0103 MAXIMUM CHLORINE GUARANTEE
+
+#### 02 NCAC 11B .0104 TOBACCO FERTILIZERS
+
+#### 02 NCAC 11B .0105 PLAIN OR UNBRANDED BAGS
+
+#### 02 NCAC 11B .0106 LABELING LIQUID COMMERCIAL FERTILIZERS
+
+#### 02 NCAC 11B .0107 LIQUID COMMERCIAL FERTILIZERS: SAMPLING
+
+#### 02 NCAC 11B .0108 BAG WEIGHTS
+
+#### 02 NCAC 11B .0109 MATERIALS INFLUENCING COLOR OF FERTILIZER
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. May 12, 1978; July 25, 1977;
+
+Repealed Eff. January 1, 1985.
+
+#### 02 NCAC 11B .0110 BORON‑FERTILIZER REGISTRATION
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. July 25, 1977;
+
+Repealed Eff. December 1, 1981.
+
+#### 02 NCAC 11B .0111 BORON‑FERTILIZER MIXTURES
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. December 1, 1981; July 25, 1977;
+
+Repealed Eff. January 1, 1985.
+
+#### 02 NCAC 11B .0112 BORON‑FERTILIZER MIXTURES: OVER .1 PERCENT
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. December 1, 1981; July 25, 1977;
+
+Repealed Eff. May 1, 1983.
+
+#### 02 NCAC 11B .0113 BORON INVESTIGATIONAL ALLOWANCES
+
+#### 02 NCAC 11B .0114 BORON‑LANDPLASTER MIXTURES FOR PEANUTS
+
+#### 02 NCAC 11B .0115 BORON PENALTIES
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. May 1, 1983; July 25, 1977;
+
+Repealed Eff. January 1, 1985.
+
+#### 02 NCAC 11B .0116 MICRO‑NUTRIENT PENALTIES
+
+History Note: Authority G.S. 106‑673;
+
+Eff. July 25, 1977;
+
+Repealed Eff. January 1, 1985.
+
+### SECTION .0200 ‑ FERTILIZER GRADE LIST: 1976‑77
+
+#### 02 NCAC 11B .0201 GRADES FOR CROPS
+
+#### 02 NCAC 11B .0202 GRADE FOR FISH PONDS
+
+#### 02 NCAC 11B .0203 NITROGEN SOLUTIONS
+
+#### 02 NCAC 11B .0204 CUSTOMER FORMULA FERTILIZER
+
+#### 02 NCAC 11B .0205 GUARANTEE
+
+#### 02 NCAC 11B .0206 LABELING CUSTOMER FORMULA FERTILIZER
+
+#### 02 NCAC 11B .0207 INSPECTION AND REPORTS
+
+#### 02 NCAC 11B .0208 REGISTRATION OF GRADE FOR PURPOSE INDICATED
+
+#### 02 NCAC 11B .0209 INDUSTRY REQUESTS FOR GRADE CHANGES
+
+History Note: Authority G.S. 106‑50.11; 106‑50.15; 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. July 22, 1976;
+
+Repealed Eff. July 25, 1977.
+
+### SECTION .0300 ‑ GRADE‑TONNAGE REPORTS
+
+#### 02 NCAC 11B .0301 REPORT REQUIRED AND METHOD OF REPORTING
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. July 25, 1977;
+
+Repealed Eff. January 1, 1985.
+
+#### 02 NCAC 11B .0302 METHOD OF REPORTING
+
+History Note: Authority G.S. 106‑50.15; 106‑673;
+
+Eff. February 1, 1976;
+
+Repealed Eff. May 12, 1978.
+
+### SECTION .0400 ‑ MIXTURES OF FERTILIZERS
+
+#### 02 NCAC 11B .0401 MIXTURES FOR USE ON COMMERCIAL CROPS
+
+#### 02 NCAC 11B .0402 REGISTRATION OF FERTILIZER‑PESTICIDE MIXTURES
+
+#### 02 NCAC 11B .0403 SPECIALTY FERTILIZER‑PESTICIDE MIXTURES
+
+History Note: Authority G.S. 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. April 22, 1981; July 21, 1978; July 25, 1977; July 31, 1976;
+
+Repealed Eff. January 1, 1985.
+
+#### 02 NCAC 11B .0404 GRADE LIST
+
+History Note: Authority G.S. 106‑50.15; 106‑673;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 25, 1977.
+
+#### 02 NCAC 11B .0405 COMPLIANCE WITH LAWS
+
+#### 02 NCAC 11B .0406 LABELING OF FERTILIZER‑LANDPLASTER‑PESTICIDE MIXTURES
+
+#### 02 NCAC 11B .0407 BAG REQUIREMENTS
+
+#### 02 NCAC 11B .0408 REQUESTS FOR FERTILIZER LABELS
+
+#### 02 NCAC 11B .0409 DATA
+
+#### 02 NCAC 11B .0410 SOIL DEFICIENCIES
+
+History Note: Authority G.S. 106‑661; 106‑673;
+
+Eff. February 1, 1976;
+
+Amended Eff. May 12, 1978;
+
+Repealed Eff. January 1, 1985.
+
+#### 02 NCAC 11B .0411 LICENSE FOR GRADES EXEMPT FROM REGISTRATION
+
+History Note: Filed as an Emergency Regulation Eff. June 26, 1981 For a Period of 120 Days to Expire
+
+on October 24, 1981;
+
+Statutory Authority G.S. 106‑660(d);
+
+Expired Eff. October 24, 1981.
+
+#### 02 NCAC 11B .0412 APPLICATION FOR REGISTRATION OF FERTILIZERS
+
+#### 02 NCAC 11B .0413 ORGANIC FERTILIZERS
+
+#### 02 NCAC 11B .0414 LICENSE FOR GRADES NOT REQUIRING REGISTRATION
+
+#### 02 NCAC 11B .0415 SMALL PACKAGE GRADE NUMERALS
+
+History Note: Authority G.S. 106‑660(a),(d); 106‑673;
+
+Eff. December 1, 1981;
+
+Repealed Eff. January 1, 1985.
+
+SUBCHAPTER 11C ‑ SEEDS
+
+This Subchapter 11C of Title 2 of the North Carolina Administrative Code (2 NCAC 11C); SEEDS; has been transferred without changes within the Department of Agriculture and recodified as Subchapter 48C of Title 2 of the North Carolina Administrative Code (2 NCAC 48C), effective January 1, 1985.
+
+SUBCHAPTER 11D ‑ LIMING MATERIALS AND LANDPLASTER
+
+This Subchapter 11D of Title 2 of the North Carolina Administrative Code (2 NCAC 11D); LIMING MATERIALS AND LANDPLASTER; has been transferred without changes within the Department of Agriculture and recodified as Subchapter 48D of Title 2 of the North Carolina Administrative Code (2 NCAC 48D), effective January 1, 1985.
