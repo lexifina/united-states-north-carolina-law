@@ -1,0 +1,53 @@
+# CHAPTER 16 ‑ RESEARCH STATIONS DIVISION
+
+## SUBCHAPTER 16A ‑ PURPOSE
+
+#### 02 NCAC 16A .0101 OBJECTIVE
+
+#### 02 NCAC 16A .0102 EXPERIMENTAL PLANS
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. January 1, 1985.
+
+## SUBCHAPTER 16B ‑ ORGANIZATION
+
+#### 02 NCAC 16B .0101 COOPERATIVE AGREEMENT
+
+#### 02 NCAC 16B .0102 RESPONSIBILITY OF AGENCIES
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. January 1, 1985.
+
+## SUBCHAPTER 16C ‑ RESEARCH STATIONS
+
+#### 02 NCAC 16C .0101 FUNCTION
+
+#### 02 NCAC 16C .0102 LOCATION AND TYPE OF ACTIVITY
+
+#### 02 NCAC 16C .0103 STAFF
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. January 1, 1985.
+
+## SUBCHAPTER 16D ‑ SERVICES
+
+#### 02 NCAC 16D .0101 FIELD DAYS
+
+#### 02 NCAC 16D .0102 RESEARCH INFORMATION
+
+#### 02 NCAC 16D .0103 GENERAL INFORMATION
+
+History Note: Authority G.S. 106‑2;
+
+Eff. February 1, 1976;
+
+Repealed Eff. January 1, 1985.
