@@ -1,0 +1,135 @@
+# CHAPTER 5 - STATE HEALTH PLAN PURCHASING ALLIANCE BOARD
+
+### SECTION .0100 - COMMUNITY SPONSORS
+
+#### 24 NCAC 05 .0101 PURPOSE
+
+#### 24 NCAC 05 .0102 SELECTION
+
+History Note: Filed as a Temporary Adoption Eff. April 22, 1994 for a Period of 180 Days or until the permanent rule becomes effective, whichever is sooner;
+
+Authority G.S. 143-626; 143-629; H.B. 729, Article 66, ch. 143;
+
+Eff. July 1, 1994;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+### SECTION .0200 - ALLIANCES
+
+#### 24 NCAC 05 .0201 PURPOSE
+
+#### 24 NCAC 05 .0202 ESTABLISHMENT OF ALLIANCE MARKET AREAS
+
+History Note: Authority G.S. 143-626;
+
+Eff. July 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+#### 24 NCAC 05 .0203 CERTIFICATION, RECERTIFICATION AND DECERTIFICATION
+
+History Note: Authority G.S. 143-626;
+
+Eff. January 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+#### 24 NCAC 05 .0204 BOARD MONITORING RESPONSIBILITIES
+
+History Note: Authority G.S. 143-626;
+
+Eff. July 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+#### 24 NCAC 05 .0205 MEMBER SERVICES
+
+History Note: Authority G.S. 143-626; 143-628;
+
+Eff. January 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+#### 24 NCAC 05 .0206 COORDINATION OF MEMBER SERVICES AMONG ALLIANCES
+
+History Note: Authority G.S. 143-626; 143-628;
+
+Eff. July 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+#### 24 NCAC 05 .0207 REQUESTS FOR PARTICIPATION BY AHCS
+
+History Note: Authority G.S. 143-628; 143-629;
+
+Eff. January 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+### SECTION .0300 - ACCOUNTABLE HEALTH CARRIERS
+
+#### 24 NCAC 05 .0301 PURPOSE
+
+#### 24 NCAC 05 .0302 DESIGNATION PROCESS
+
+#### 24 NCAC 05 .0303 DESIGNATION REVIEW TECHNICAL ADVISORY COMMITTEE
+
+History Note: Filed as a Temporary Adoption Eff. April 22, 1994 for a Period of 180 Days or until the permanent rule becomes effective, whichever is sooner;
+
+Authority G.S. 143-626; 143-629; H.B. 729, Article 66, ch. 143;
+
+Eff. July 1, 1994;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+### SECTION .0400 ‑ SMALL EMPLOYER PARTICIPATION IN ALLIANCES
+
+#### 24 NCAC 05 .0401 PURPOSE
+
+#### 24 NCAC 05 .0402 DEFINITIONS
+
+#### 24 NCAC 05 .0403 APPLICATION FOR MEMBERSHIP
+
+#### 24 NCAC 05 .0404 PARTICIPATION REQUIREMENTS
+
+#### 24 NCAC 05 .0405 ANNUAL RENEWAL
+
+#### 24 NCAC 05 .0406 EMPLOYER QUALIFICATION AND EMPLOYEE ENROLLMENT PERIOD
+
+#### 24 NCAC 05 .0407 WAITING PERIOD
+
+#### 24 NCAC 05 .0408 OPEN ENROLLMENT PERIOD
+
+#### 24 NCAC 05 .0409 ENROLLMENT ADDITIONS OUTSIDE OPEN ENROLLMENT
+
+#### 24 NCAC 05 .0410 DISENROLLMENT OF MEMBER SMALL EMPLOYER
+
+#### 24 NCAC 05 .0411 DISENROLLMENT OF ENROLLEES
+
+#### 24 NCAC 05 .0412 CONTINUATION OF BENEFITS
+
+#### 24 NCAC 05 .0413 PARTICIPATION OF AND PAYMENT TO INSURANCE AGENTS AND BROKERS
+
+#### 24 NCAC 05 .0414 ALLIANCE PARTICIPATION FEE
+
+#### 24 NCAC 05 .0415 NOTIFICATION OF RATE CHANGES
+
+History Note: Authority G.S. 143-626;
+
+Eff. August 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
+
+#### 24 NCAC 05 .0416 RESERVED FOR FUTURE CODIFICATION
+
+#### 24 NCAC 05 .0417 RESERVED FOR FUTURE CODIFICATION
+
+#### 24 NCAC 05 .0418 RESERVED FOR FUTURE CODIFICATION
+
+#### 24 NCAC 05 .0419 MONTHLY PAYMENTS TO ACCOUNTABLE HEALTH CARRIERS
+
+History Note: Authority: G.S. 143-626; 143-631;
+
+Eff. October 1, 1995;
+
+Repealed Eff. December 31, 2000 pursuant to S.L. 2000-67, s.21.2.
