@@ -1,0 +1,37 @@
+# Title 02 - Agriculture and Consumer Services — Chapter 56 - Hurricane Floyd Agriculture Crisis Fund
+
+CHAPTER 56 - HURRICANE FLOYD AGRICULTURE CRISIS FUND
+
+### SECTION .0100 – PURPOSE: AVAILABILITY OF FUNDS: DEFINITIONS: EXPIRATION
+
+#### 02 NCAC 56 .0101 PURPOSE
+
+#### 02 NCAC 56 .0102 AVAILABILITY OF FUNDS
+
+#### 02 NCAC 56 .0103 DEFINITIONS
+
+#### 02 NCAC 56 .0104 EXPIRATION
+
+History Note: Authority S.L. 1999-463;
+
+Temporary Adoption Eff. June 13, 2001 to expire on January 1, 2003;
+
+Temporary Adoption expired January 1, 2003.
+
+CHAPTER 56 - HURRICANE FLOYD AGRICULTURE CRISIS FUND
+
+### SECTION .0200 - FARM FINANCIAL COUNSELING
+
+#### 02 NCAC 56 .0201 ELIGIBILITY FOR ASSISTANCE
+
+#### 02 NCAC 56 .0202 ASSISTANCE AVAILABLE
+
+#### 02 NCAC 56 .0203 COUNSELING PROVIDERS
+
+#### 02 NCAC 56 .0204 APPLICATION PROCEDURES
+
+History Note: Authority S.L. 1999-463;
+
+Temporary Adoption Eff. June 13, 2001 to expire on January 1, 2003;
+
+Temporary Adoption expired January 1, 2003.
