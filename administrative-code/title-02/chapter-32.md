@@ -1,0 +1,37 @@
+# CHAPTER 32 ‑ ADVISORY BOARD FOR NATURAL HISTORY MUSEUM
+
+## SUBCHAPTER 32A ‑ PURPOSE
+
+#### 02 NCAC 32A .0101 OBJECTIVE
+
+#### 02 NCAC 32A .0102 ANNUAL REPORT
+
+History Note: Authority G.S. 106‑22(15);
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 17, 1981.
+
+## SUBCHAPTER 32B ‑ ORGANIZATION
+
+#### 02 NCAC 32B .0101 MEMBERS OF BOARD
+
+#### 02 NCAC 32B .0102 CHAIRMAN OF BOARD
+
+History Note: Authority G.S. 106‑22(15);
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 17, 1981.
+
+## SUBCHAPTER 32C ‑ MEETINGS
+
+#### 02 NCAC 32C .0101 SCHEDULE
+
+#### 02 NCAC 32C .0102 LOCATIONS
+
+History Note: Authority G.S. 106‑22(15);
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 17, 1981.
