@@ -1,0 +1,39 @@
+# CHAPTER 28 ‑ PESTICIDE ADVISORY COMMITTEE
+
+## SUBCHAPTER 28A ‑ ORGANIZATION
+
+#### 02 NCAC 28A .0101 BOARD MEMBERS
+
+#### 02 NCAC 28A .0102 TERMS OF MEMBERS
+
+#### 02 NCAC 28A .0103 PER DIEM OF MEMBERS
+
+History Note: Authority G.S. 143‑439;
+
+Eff. February 1, 1976;
+
+Repealed Eff. September 1, 1987.
+
+## SUBCHAPTER 28B ‑ FUNCTIONS
+
+#### 02 NCAC 28B .0101 ADVISORY CAPACITY
+
+#### 02 NCAC 28B .0102 ADVISORY CAPACITY: SCOPE
+
+History Note: Authority G.S. 143‑439;
+
+Eff. February 1, 1976;
+
+Repealed Eff. September 1, 1987.
+
+## SUBCHAPTER 28C ‑ MEETINGS
+
+#### 02 NCAC 28C .0101 SCHEDULING OF MEETINGS
+
+#### 02 NCAC 28C .0102 LOCATION OF MEETINGS
+
+History Note: Authority G.S. 143‑439;
+
+Eff. February 1, 1976;
+
+Repealed Eff. September 1, 1987.
