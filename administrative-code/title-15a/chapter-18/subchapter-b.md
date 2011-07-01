@@ -1,0 +1,99 @@
+## SUBCHAPTER 18B ‑ MOSQUITO CONTROL
+
+### SECTION .0100 ‑ STATE AID FOR MOSQUITO CONTROL
+
+Codifier's Note: 15A NCAC 18B .0100 was transferred and recodified from 10 NCAC 10C .0200, effective April 4, 1990.
+
+#### 15A NCAC 18B .0101 PROGRAM APPLICATION FORMS
+
+#### 15A NCAC 18B .0102 ALLOWABLE CREDITS
+
+#### 15A NCAC 18B .0103 SPENDING RESTRICTIONS
+
+#### 15A NCAC 18B .0104 AGREEMENTS
+
+#### 15A NCAC 18B .0105 AUTHORIZED OFFICIALS
+
+#### 15A NCAC 18B .0106 ALLOCATION OF FUNDS FOR MOSQUITO CONTROL ACTIVITIES
+
+#### 15A NCAC 18B .0107 AUTHORIZED CHANGES IN ALLOCATION RULES
+
+History Note: Authority G.S. 130A‑347;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 5, 1977;
+
+Amended Eff. September 1, 1990; June 1, 1990; January 1, 1986; October 1, 1984; July 1, 1982; January 1, 1980;
+
+Repealed Eff. July 1, 2011 pursuant to G.S. 150B-21.7.
+
+#### 15A NCAC 18B .0108 CRITERIA FOR APPROVAL AND DISAPPROVAL
+
+History Note: Authority G.S. 130A‑347;
+
+Eff. January 1, 1980;
+
+Amended Eff. January 1, 1986; July 1, 1982;
+
+Repealed Eff. July 1, 2011 pursuant to G.S. 150B-21.7.
+
+### SECTION .0200 ‑ SANITATION OF BEDDING (transferred to 02 NCAC 61 .0101-.0112)
+
+15A NCAC 18B .0201 was transferred and recodified from 10 NCAC 10C .0312, 15A NCAC 18B .0202-.0204 were transferred and recodified from 10 NCAC 10C .0314-.0316, 15A NCAC 18B .0205-.0211 were transferred and recodified from 10 NCAC 10C .0318-.0324, 15A NCAC 18B .0212 was transferred and recodified from 10 NCAC 10C .0326, transfers and recodifications effective April 4, 1990.
+
+#### 15A NCAC 18B .0201 DEFINITIONS (transferred to 02 ncac 61 .0101)
+
+#### 15A NCAC 18B .0202 AUTHORIZED SANITIZING PROCESSES (transferred to 02 NCAC 61 .0102)
+
+#### 15A NCAC 18B .0203 OTHER METHODS OF SANITIZING (Transferred to 02 ncac 61 .0103)
+
+#### 15A NCAC 18B .0204 DISPOSAL OF UNCLEAN BEDDING (transferred to 02 ncac 61 .0104)
+
+#### 15A NCAC 18B .0205 STORAGE OF SECONDHAND OR PREVIOUSLY‑USED MATERIALS (transferred to 02 ncac 61 .0105)
+
+#### 15A NCAC 18B .0206 NON‑TRANSFERABLE REGISTRATION (transferred to 02 ncac 61 .0106)
+
+#### 15A NCAC 18B .0207 TRANSFER OF MANUFACTURERS' AND SANITIZERS' LICENSES (transferred to 02 NCAC 61 .0107)
+
+#### 15A NCAC 18B .0208 LICENSE FEES AND APPLICATIONS (transferred to 02 ncac 61 .0108)
+
+#### 15A NCAC 18B .0209 CANCELLATION OF LICENSES (transferred to 02 ncac 61 .0109)
+
+#### 15A NCAC 18B .0210 DURABLE MATERIALS FOR TAGS (Transferred to 02 NCAC 61 .0110)
+
+#### 15A NCAC 18B .0211 EFFECTIVE DATE OF LICENSES (Transferred to 02 NCAC 61 .0111)
+
+#### 15A NCAC 18B .0212 SEVERABILITY (Transferred to 02 NCAC 61 .0112)
+
+### SECTION .0300 ‑ CONTROL OF IMPOUNDED WATER
+
+Codifier's Note: 15A NCAC 18B .0300 was transferred and recodified from 10 NCAC 10C .0400, effective April 4, 1990.
+
+#### 15A NCAC 18B .0301 DEFINITIONS
+
+#### 15A NCAC 18B .0302 APPLICATION
+
+#### 15A NCAC 18B .0303 ISSUANCE OF CONSTRUCTION PERMIT
+
+#### 15A NCAC 18B .0304 INSPECTIONS
+
+#### 15A NCAC 18B .0305 IMPOUNDING PERMIT
+
+#### 15A NCAC 18B .0306 REPORTS
+
+#### 15A NCAC 18B .0307 INSPECTION OF IMPOUNDED WATERS
+
+#### 15A NCAC 18B .0308 CORRECTION MEASURES
+
+#### 15A NCAC 18B .0309 SURVEILLANCE
+
+History Note: Authority G.S. 130A‑348;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 5, 1977;
+
+Amended Eff. September 1, 1990; June 30, 1980; June 15, 1979;
+
+Repealed Eff. July 1, 2011 pursuant to G.S. 150B-21.7.
