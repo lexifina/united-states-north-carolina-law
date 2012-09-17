@@ -1,0 +1,69 @@
+## SUBCHAPTER 2F ‑ CONSTRUCTION LOANS
+
+### SECTION .0100 ‑ FEDERAL, STATE REVOLVING FUND PRIORITY
+
+#### 15A NCAC 02F .0101 PURPOSE OF THESE REGULATIONS
+
+#### 15A NCAC 02F .0102 GENERAL CRITERIA
+
+#### 15A NCAC 02F .0103 BASES FOR PRIORITY
+
+#### 15A NCAC 02F .0104 DEFINITIONS
+
+History Note: Authority G.S. 143‑215.3(a)(4); 159G‑5(c);
+
+Eff. February 1, 1976;
+
+Amended Eff. August 1, 1990; July 1, 1990; May 1, 1989; November 16, 1979; July 12, 1976;
+
+Repealed Eff. January 1, 2006 pursuant to G.S. 150B-21.7 as a result of S.L. 2005-454, s. 2. Codifier received notification on September 17, 2012.
+
+#### 15A NCAC 02F .0105 EFFECTIVE CONTINGENT UPON FEDERAL FUNDS ALLOCATED
+
+History Note: Authority G.S. 143‑215(a)(14); 143‑215.3(a)(13);
+
+Eff. February 1, 1976;
+
+Amended Eff. November 16, 1979;
+
+Repealed Eff. August 1, 1990.
+
+### SECTION .0200 ‑ STATE GRANTS: STATE LOANS
+
+#### 15A NCAC 02F .0201 STATE GRANTS
+
+#### 15A NCAC 02F .0202 STATE LOANS
+
+History Note: Authority G.S. 143‑215.3(a)(4); 150B‑14(c);
+
+Eff. May 20, 1976;
+
+Amended Eff. July 1, 1988;
+
+Repealed Eff. January 1, 2006 pursuant to G.S. 150B-21.7 as a result of S.L. 2005-454, s. 2. Codifier received notification on September 17, 2012.
+
+### SECTION .0300 ‑ POLICIES
+
+#### 15A NCAC 02F .0301 SEWAGE TREATMENT WORKS PROJECTS
+
+#### 15A NCAC 02F .0302 STATE MATCHING GRANTS PROCEDURE
+
+#### 15A NCAC 02F .0303 STATE GRANTS FROM THE POLLUTION CONTROL ACCOUNT
+
+#### 15A NCAC 02F .0304 LIMITATIONS ON STATE CLEAN WATER GRANTS
+
+#### 15A NCAC 02F .0305 STEP GRANTS
+
+#### 15A NCAC 02F .0306 FEDERAL FUNDING RESERVE ACCOUNT PRIORITY
+
+#### 15A NCAC 02F .0307 STATE GRANTS ELIGIBILITY
+
+#### 15A NCAC 02F .0308 DELEGATION OF STATE GRANTS AUTHORITY
+
+History Note: Authority G.S. 143‑215.3(a)(1); 143‑215.3(a)(4); 143‑215.3(a)(13);
+
+Eff. February 1, 1976;
+
+Amended Eff. January 1, 1979;
+
+Repealed Eff. July 1, 1988.
