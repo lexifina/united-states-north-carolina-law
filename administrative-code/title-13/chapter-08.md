@@ -1,0 +1,49 @@
+# CHAPTER 08 ‑ STATISTICS DIVISION
+
+### SECTION .0100 ‑ GENERAL RULES
+
+#### 13 NCAC 08 .0101 NAME: ADDRESS
+
+#### 13 NCAC 08 .0102 PURPOSE: RESPONSIBILITIES
+
+#### 13 NCAC 08 .0103 ORGANIZATION
+
+#### 13 NCAC 08 .0104 DEFINITIONS
+
+#### 13 NCAC 08 .0105 REQUESTS FOR PUBLICATIONS
+
+History Note: Authority G.S. 95‑4; 95‑4(1); 95‑6; 95‑12; 95‑144;
+
+Eff. February 1, 1976;
+
+Readopted September 30, 1977;
+
+Pursuant to G.S. 150B-21.3A, rules Expired January 1, 2015.
+
+### SECTION .0200 ‑ CURRENT EMPLOYMENT
+
+#### 13 NCAC 08 .0201 STATEMENT OF ACTIVITY FORM
+
+#### 13 NCAC 08 .0202 EMPLOYMENT: HOURS AND EARNINGS FORMS
+
+#### 13 NCAC 08 .0203 PUBLICATION
+
+History Note: Authority G.S. 95‑6; 95‑12;
+
+Eff. February 1, 1976;
+
+Repealed Eff. October 28, 1976.
+
+### SECTION .0300 ‑ OSHA RECORDKEEPING
+
+#### 13 NCAC 08 .0301 COLLECTION: FORM USED
+
+#### 13 NCAC 08 .0302 PUBLICATION
+
+History Note: Authority G.S. 95‑143; 95‑144;
+
+Eff. February 1, 1976;
+
+Readopted September 30, 1977;
+
+Pursuant to G.S. 150B-21.3A, rules Expired January 1, 2015.
