@@ -1,0 +1,135 @@
+# TITLE 16 – STATE BOARD OF EDUCATION
+
+# CHAPTER 01 – DEPARTMENTAL RULES
+
+## SUBCHAPTER 01A – ORGANIZATIONAL RULES
+
+#### 16 ncac 01a .0101 definitions
+
+History Note: Authority N.C. Constitution, Article IX, Section 5;
+
+Eff. February 1, 1976;
+
+Amended Eff. April 1, 1997; January 1, 1993; August 1, 1991; July 1, 1986;
+
+Expired Eff. April 21, 2016 for failure to report pursuant to G.S. 150B-21.3A(b).
+
+#### 16 NCAC 01A .0102 ADMINISTRATIVE PROCEDURES
+
+History Note: Authority G.S. 115C‑2; N.C. Constitution, Article IX, Section 5;
+
+Eff. February 1, 1976;
+
+Amended Eff. July 1, 1986;
+
+Repealed Eff. July 16, 1988 in accordance with G.S. 150B‑59(c).
+
+#### 16 NCAC 01A .0103 ORGANIZATION OF DEPARTMENT
+
+History Note: Authority G.S. 115C‑12(3); N.C. Constitution, Article IX, Sec. 5;
+
+Eff. July 1, 1986;
+
+Repealed Eff. April 1, 1997.
+
+#### 16 ncac 01a .0104 personnel allotments
+
+#### 16 NCAC 01A .0105 SALARY SCHEDULES
+
+History Note: Authority G.S. 115C-12(9)a; 115C-301(c);
+
+Eff July 1, 1986;
+
+Expired Eff. April 21, 2016 for failure to report pursuant to G.S. 150B-21.3A(b).
+
+#### 16 NCAC 01A .0106 PETITIONS FOR RULE-MAKING
+
+History Note: Authority G.S. 150B-20;
+
+Eff. July 1, 1993;
+
+Expired Eff. April 21, 2016 for failure to report pursuant to G.S. 150B-21.3A(b).
+
+## SUBCHAPTER 1B ‑ RULES OF PRACTICE
+
+### SECTION .0100 ‑ RULE‑MAKING
+
+#### 16 NCAC 01B .0101 STATUTORY PROVISIONS
+
+#### 16 NCAC 01B .0102 COMMENCEMENT OF A RULE‑MAKING PROCEEDING
+
+#### 16 NCAC 01B .0103 INITIATING OFFICERS
+
+#### 16 NCAC 01B .0104 FORM OF PETITION: COMMENCEMENT OF RULE‑MAKING
+
+#### 16 NCAC 01B .0105 APPOINTMENT OF HEARING OFFICER
+
+#### 16 NCAC 01B .0106 COMMENCEMENT OF RULE‑MAKING PROCEEDING: NOTICE
+
+#### 16 NCAC 01B .0107 PUBLIC PARTICIPATION
+
+#### 16 NCAC 01B .0108 AUTHORITY AND DUTIES OF HEARING OFFICER
+
+#### 16 NCAC 01B .0109 FINAL RULE MAKER
+
+#### 16 NCAC 01B .0110 EMERGENCY RULE‑MAKING
+
+History Note: Authority G.S. 150B; 150B‑12; 150B‑13; 150B‑16; N.C. Constitution, Article IX, Section 5;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 1, 1986.
+
+### SECTION .0200 ‑ DECLARATORY RULINGS
+
+#### 16 NCAC 01B .0201 DECLARATORY RULINGS: REQUESTS
+
+#### 16 NCAC 01B .0202 DECLARATORY RULINGS: DECISION
+
+History Note: Authority G.S. 150A‑17; N.C. Constitution, Article IX, Section 5;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 1, 1986.
+
+### SECTION .0300 ‑ CONTESTED CASES
+
+#### 16 NCAC 01B .0301 DEFINITIONS
+
+#### 16 NCAC 01B .0302 INFORMAL RESOLUTION OF CONTESTED CASES FAVORED
+
+#### 16 NCAC 01B .0303 COMMENCEMENT OF A CONTESTED CASE HEARING
+
+#### 16 NCAC 01B .0304 SUBJECT PARTY'S REQUEST FOR HEARING
+
+#### 16 NCAC 01B .0305 DEPARTMENTAL NOTICE OF CONTESTED CASE
+
+#### 16 NCAC 01B .0306 DECISION MAKER
+
+#### 16 NCAC 01B .0307 REMOVAL OF A DECISION MAKER
+
+#### 16 NCAC 01B .0308 INTERVENTION
+
+#### 16 NCAC 01B .0309 FINAL DEPARTMENTAL DECISION: REVIEW OF DECISIONS
+
+#### 16 NCAC 01B .0310 PROPOSAL FOR DECISION: RIGHT TO FILE EXCEPTIONS
+
+#### 16 NCAC 01B .0311 INSPECTION OF RECORDS
+
+History Note: Authority G.S. 150B‑23(a),(b),(d); 150B‑31(b); 150B‑32; 150B‑33; 150B‑34; 150B‑36; 150B‑37; N.C. Constitution, Article IX, Section 5;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 1, 1986.
+
+## SUBCHAPTER 1C ‑ COMMISSIONS
+
+#### 16 NCAC 01C .0101 STATE TEXTBOOK COMMISSION: DUTIES
+
+#### 16 NCAC 01C .0102 STATE TEXTBOOK COMMISSION: POLICIES
+
+History Note: Authority G.S. 115C‑88;
+
+Eff. February 1, 1976;
+
+Repealed Eff. July 1, 1986.
