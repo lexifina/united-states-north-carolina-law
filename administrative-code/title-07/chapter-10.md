@@ -1,0 +1,41 @@
+# CHAPTER 10 ‑ JOHN MOTLEY MOREHEAD MEMORIAL COMMISSION
+
+#### 07 NCAC 10 .0101 PROCEDURES
+
+#### 07 NCAC 10 .0102 RULEMAKING
+
+#### 07 NCAC 10 .0103 PURPOSE
+
+#### 07 NCAC 10 .0104 HOURS OF OPERATION
+
+#### 07 NCAC 10 .0105 ADMISSION CHARGE
+
+#### 07 NCAC 10 .0106 VISITATION
+
+#### 07 NCAC 10 .0107 GUIDED TOURS
+
+#### 07 NCAC 10 .0108 GREENSBORO PRESERVATION SOCIETY
+
+#### 07 NCAC 10 .0109 GIFTS AND LOANS
+
+#### 07 NCAC 10 .0110 PARKING
+
+History Note: Authority G.S. 143B‑111; 150B‑11;
+
+Eff. February 4, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Amended Eff. June 1, 1989;
+
+Expired Eff. August 1, 2017 pursuant to G.S. 150B-21.3A.
+
+#### 07 NCAC 10 .0111 CITATION
+
+History Note: Authority G.S. 143B‑111; 150B‑11;
+
+Eff. February 4, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Repealed Eff. June 1, 1989.
