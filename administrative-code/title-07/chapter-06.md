@@ -1,0 +1,69 @@
+# CHAPTER 06 ‑ TRYON PALACE COMMISSION
+
+### SECTION .0100 ‑ GENERAL REGULATIONS
+
+#### 07 NCAC 06 .0101 RULEMAKING AND ADJUDICATION PROCEDURES
+
+#### 07 NCAC 06 .0102 INITIATION OF RULEMAKING
+
+History Note: Authority G.S. 121‑14; 121‑20; 143B‑71; 150B‑11;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Amended Eff. June 1, 1989;
+
+Expired Eff. August 1, 2017 pursuant to G.S. 150B-21.3A.
+
+#### 07 NCAC 06 .0103 PURPOSE
+
+#### 07 NCAC 06 .0104 MEMBERS AND SELECTION
+
+History Note: Authority G.S. 121‑14; 121‑20; 143B‑71; 143B‑72;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Repealed Eff. June 1, 1989.
+
+### SECTION .0200 ‑ TRYON PALACE USE REGULATIONS
+
+#### 07 NCAC 06 .0201 HOURS OF OPERATION
+
+#### 07 NCAC 06 .0202 ADMISSION PRICES
+
+#### 07 NCAC 06 .0203 VISITATION RULES
+
+#### 07 NCAC 06 .0204 USE OF THE AUDITORIUM
+
+#### 07 NCAC 06 .0205 RESEARCH
+
+#### 07 NCAC 06 .0206 AUDIOVISUAL AIDS
+
+#### 07 NCAC 06 .0207 PHOTOGRAPHIC SERVICES
+
+#### 07 NCAC 06 .0208 TOURS
+
+History Note: Authority G.S. 121‑14; 121‑20; 143B‑71;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Repealed Eff. June 1, 1989.
+
+### SECTION .0300 ‑ COLLECTION RULES FOR TRYON PALACE
+
+#### 07 NCAC 06 .0301 PURPOSE
+
+#### 07 NCAC 06 .0302 OFFERS OF GIFT OR LOAN
+
+History Note: Authority G.S. 121‑14; 121‑20; 143B‑71;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Repealed Eff. June 1, 1989.
