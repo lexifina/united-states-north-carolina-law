@@ -1,0 +1,17 @@
+# CHAPTER 09 ‑ EDENTON HISTORICAL COMMISSION
+
+#### 07 NCAC 09 .0101 RULEMAKING AND ADJUDICATION PROCEDURES
+
+#### 07 NCAC 09 .0102 INITIATION OF RULEMAKING
+
+#### 07 NCAC 09 .0103 HISTORIC EDENTON
+
+History Note: Authority G.S. 143B‑95; 150B‑11;
+
+Eff. February 1, 1976;
+
+Readopted Eff. December 1, 1977;
+
+Amended Eff. June 1, 1989;
+
+Expired Eff. August 1, 2017 pursuant to G.S. 150B-21.3A.
