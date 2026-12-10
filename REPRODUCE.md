@@ -1249,7 +1249,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
@@ -1257,398 +1257,398 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - none
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
-- Claude Code wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote the code and chose the source; it did not write or alter any legal text. The code is deterministic and runs no model.
 - A model selected source/date evidence and wrote deterministic parsing code; no model wrote or changed law text.
 - A model selected the date evidence and wrote deterministic verification code; no model wrote or changed law text.
